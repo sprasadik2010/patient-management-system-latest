@@ -3,7 +3,7 @@ from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
 
-from database import get_db
+from database_neon import get_db
 from app.routers.auth import authenticate_user, create_access_token, get_password_hash
 from app.schemas import Token, UserCreate
 from app.models import User

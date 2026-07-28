@@ -1,5 +1,5 @@
 from sqlalchemy.orm import Session
-from database import SessionLocal, engine
+from database_neon import SessionLocal, engine
 from models import Base, User, Doctor
 from auth import get_password_hash
 
